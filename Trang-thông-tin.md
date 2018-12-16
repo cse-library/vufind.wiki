@@ -35,7 +35,7 @@ Kiểm tra http://yourdspacehostname:8080/oai/ có chạy hay không? Nếu khô
 `chmod +x /dspace/bin/dspace`<br>
 `/dspace/bin/dspace oai import`<br>
 * Trong Vufind<br>
-Mở OAI-PMH trong Vufind:<br>
+Mở OAI-PMH trong Vufind yourvufindhostname/vufind/oai<br>
 Cấu hình oai.ini dẫn tới Dspace:<br>
 `vi $VUFIND_LOCAL_DIR/harvest/oai.ini`<br>
 _[DSpace]<br>_
