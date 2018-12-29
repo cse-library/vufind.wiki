@@ -1,3 +1,4 @@
+1. Cài đặt Docker:<br>
 Tiến hành cài đặt một số chương trình hỗ trợ cho Docker và kích hoạt repo extras của CentOS-Base. <br>
 `yum-config-manager --enable extras `<br>
 `yum install -y yum-utils device-mapper-persistent-data lvm2 `<br>
@@ -8,6 +9,7 @@ Tiến hành cài đặt Docker CE<br>
 Khởi động Docker và cấu hình startup cho Docker. <br>
 `systemctl start docker`<br>
 `systemctl enable docker`<br>
+2. Chạy Docker Vufind, Koha, Dspace: <br>
 Giải nén File 7z thành file .tar <br>
 `sudo docker load -i <Đường dẫn tới file image_vufind_5_0_1v1_3.tar> `<br>
 Sau khi load thành công dùng lệnh `sudo docker images` để kiểm tra images đã load thành công.<br>
