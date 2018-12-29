@@ -5,6 +5,11 @@
 `export KOHA_CONF=/etc/koha/sites/library/koha-conf.xml  `<br>
 Xuất dữ liệu Koha thành file dạng XML: <br>
 `/usr/share/koha/bin/export_records.pl --format=xml  --filename="koha.xml"`<br>
+* Trên máy chủ:<br>
+Copy file koha.xml sang máy chủ.<br>
+`sudo docker cp koha:<đường dẫn>/koha.xml <đường dẫn tới vị trí cần đặt file ở máy chủ>`<br>
+Đưa file koha.xml vào Docker Vufind.<br>
+`sudo docker cp <đường dẫn>/koha.xml vufind:/usr/local/vufind/import/koha.xml`<br>
 * Trong Vufind:<br>
 Sao chép file marc_local.properties từ $VUFIND_HOME/import sang $VUFIND_LOCAL_DIR/import: <br>
 `cp $VUFIND_HOME/import/marc_local.properties $VUFIND_LOCAL_DIR/import/`<br>
