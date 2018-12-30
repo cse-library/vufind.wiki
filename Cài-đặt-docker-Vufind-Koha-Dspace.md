@@ -34,6 +34,10 @@ Chạy các docker đã load images thành công.<br>
 Sau khi chạy thành công dùng lệnh `sudo docker ps` để kiểm tra các images đã chạy thành công. <br>
 Lệnh vào Docker đã chạy thành công. <br>
 `sudo docker exec -it vufind bash`(có thể thay vufind bằng các tên của docker khác như koha, dspace.)<br>
+Tắt 1 Docker đang chạy.<br>
+`sudo docker stop koha<hoặc dspace, vufind>`<br>
+Chạy 1 Docker đang chạy.<br>
+`sudo docker start koha<hoặc dspace, vufind>`<br>
 Copy 1 file từ Docker sang máy chủ.<br>
 `sudo docker cp koha:<đường dẫn tới file cần lấy ra trong Docker> <đường dẫn tới vị trí cần đặt file ở máy chủ>`<br>
 Tương tự với copy 1 file từ máy chủ vào Docker.<br>
