@@ -11,7 +11,7 @@ Khởi động Docker và cấu hình startup cho Docker. <br>
 `systemctl enable docker`<br>
 <b>2. Cài đặt 7z (Nếu chưa có):</b> <br>
 Cài đặt repository.<br>
-`wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.i686.rpm`<br>
+`sudo yum install epel-release`<br>
 `rpm -ivh rpmforge-release-0.5.2-2.el6.rf.i686.rpm`<br>
 Cài đặt 7zip.<br>
 `yum install p7zip`<br>
