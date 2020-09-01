@@ -12,7 +12,6 @@ Khởi động Docker và cấu hình startup cho Docker. <br>
 <b>2. Cài đặt 7z (Nếu chưa có):</b> <br>
 Cài đặt repository.<br>
 `sudo yum install epel-release`<br>
-`rpm -ivh rpmforge-release-0.5.2-2.el6.rf.i686.rpm`<br>
 Cài đặt 7zip.<br>
 `yum install p7zip`<br>
 Để giải nén file.<br>
